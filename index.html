@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nafis Fuad | Frontend Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Inter',sans-serif;
+  background:#0f0f1a;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  width:100%;
+  padding:20px 0;
+  backdrop-filter:blur(15px);
+  background:rgba(255,255,255,0.05);
+  text-align:center;
+  z-index:1000;
+  transition:.3s;
+}
+nav.sticky{
+  background:rgba(153,69,231,0.9);
+}
+.logo{
+  font-weight:700;
+  font-size:24px;
+  letter-spacing:1px;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+  background:linear-gradient(135deg,#9945e7,#5d3fd3,#0f0f1a);
+}
+.hero h1{
+  font-size:3rem;
+}
+.highlight{
+  background:linear-gradient(90deg,#ff8f7a,#f2c6d4);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.hero h2{
+  margin:15px 0;
+  font-weight:600;
+  color:#ff8f7a;
+}
+.hero p{
+  max-width:600px;
+  margin-bottom:25px;
+  color:#ddd;
+}
+.btn{
+  display:inline-block;
+  padding:12px 25px;
+  border-radius:30px;
+  font-weight:600;
+  margin:10px;
+  transition:.3s;
+}
+.primary{
+  background:#fff;
+  color:#9945e7;
+}
+.primary:hover{
+  transform:translateY(-3px);
+}
+.secondary{
+  border:2px solid #fff;
+  color:#fff;
+}
+.secondary:hover{
+  background:#fff;
+  color:#9945e7;
+}
+
+/* SECTION */
+section{
+  padding:80px 20px;
+  text-align:center;
+}
+.title{
+  font-size:2rem;
+  margin-bottom:50px;
+  font-weight:700;
+}
+
+/* CARDS */
+.boxes{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:25px;
+}
+.box{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(12px);
+  padding:30px;
+  border-radius:20px;
+  width:280px;
+  transition:.4s;
+  border:1px solid rgba(255,255,255,0.08);
+  cursor:pointer;
+}
+.box:hover{
+  transform:translateY(-10px);
+  background:linear-gradient(135deg,#9945e7,#5d3fd3);
+}
+.box h3 a{
+  color:inherit;
+  text-decoration:none;
+  transition:.3s;
+}
+.box:hover h3 a{
+  color:#fff;
+}
+
+/* CONTACT */
+.contact{
+  background:#111;
+}
+.contact form{
+  max-width:500px;
+  margin:auto;
+}
+.contact input,
+.contact textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:8px;
+}
+.contact button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  background:#9945e7;
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+.contact button:hover{
+  background:#5d3fd3;
+}
+
+/* FOOTER */
+footer{
+  padding:20px;
+  text-align:center;
+  background:#0a0a12;
+  font-size:14px;
+  color:#aaa;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero h1{font-size:2.2rem}
+  .boxes{flex-direction:column;align-items:center;}
+  .box{width:90%;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Nafis Fuad</div>
+</nav>
+
+<section class="hero">
+<h1>Hi, I'm <span class="highlight">Nafis</span></h1>
+<h2><span class="typed"></span></h2>
+<p>I build modern, responsive web applications with clean UI, smooth UX, and scalable architecture.</p>
+<a href="#portfolio" class="btn primary">View Work</a>
+<a href="https://drive.google.com/uc?export=download&id=1AVM59HH_5wuS43-X3s3bBX2HNgUirszF" 
+   class="btn secondary" target="_blank">Download Resume</a>
+</section>
+
+<section>
+<div class="title">Skills</div>
+<div class="boxes">
+<div class="box"><h3>React</h3></div>
+<div class="box"><h3>JavaScript</h3></div>
+<div class="box"><h3>HTML & CSS</h3></div>
+<div class="box"><h3>C#</h3></div>
+<div class="box"><h3>Git & GitHub</h3></div>
+</div>
+</section>
+
+<section id="portfolio">
+<div class="title">Featured Projects</div>
+<div class="boxes">
+  <div class="box"><h3><a href="https://sampleatmweb.netlify.app" target="_blank">ATM System</a></h3>
+  <p>Console banking simulation, live demo available.</p></div>
+
+  <div class="box"><h3><a href="https://github.com/fuadnafis57/Weather-app.git" target="_blank">Weather App</a></h3>
+  <p>API-based real-time weather dashboard.</p></div>
+
+  <div class="box"><h3><a href="https://github.com/fuadnafis57/pro.git" target="_blank">Police Public Interaction System</a></h3>
+  <p>VB.NET application for complaint registration and status tracking.</p></div>
+
+  <div class="box"><h3><a href="https://focus-guard-82y1.vercel.app/" target="_blank"> AI Focus Guard </a></h3>
+  <p>Track your focus activity & warn you in your distraction.</p></div>
+</div>
+</section>
+
+<section class="contact">
+<div class="title">Contact Me</div>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+© 2025 Nafis Fuad • Built with passion
+</footer>
+
+<script>
+// Sticky Navbar
+window.addEventListener("scroll",()=>{
+document.querySelector("nav").classList.toggle("sticky",window.scrollY>20)
+})
+
+// Typing Effect
+const roles=["Frontend Developer","React Enthusiast","UI Designer"]
+let i=0,j=0,current="",isDeleting=false
+function type(){
+let typed=document.querySelector(".typed")
+current=roles[i]
+typed.textContent=current.slice(0,j)
+if(!isDeleting && j<current.length){j++;setTimeout(type,120)}
+else if(isDeleting && j>0){j--;setTimeout(type,60)}
+else{isDeleting=!isDeleting;if(!isDeleting)i=(i+1)%roles.length;setTimeout(type,800)}
+}
+document.addEventListener("DOMContentLoaded",type)
+</script>
+
+</body>
+</html>
